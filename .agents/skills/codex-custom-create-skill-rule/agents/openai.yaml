@@ -1,0 +1,5 @@
+# [선택] Codex 인터페이스 메타데이터 (필요 시 주석을 해제하고 수정하여 사용하십시오)
+# interface:
+#   display_name: "codex-custom-create-skill-rule"
+#   short_description: "codex-custom-create-skill-rule 작업을 안전하게 수행합니다."
+#   default_prompt: "Use $codex-custom-create-skill-rule to perform this task."

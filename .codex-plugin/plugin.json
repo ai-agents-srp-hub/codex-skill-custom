@@ -1,0 +1,16 @@
+{
+  "name": "codex-skill-custom",
+  "version": "1.0.0",
+  "description": "OpenAI Codex 표준 규격에 맞추어 Skill(.agents/skills/<name>/SKILL.md) 및 Rule(AGENTS.md) 파일을 자동 생성하는 메타 스킬 세트입니다.",
+  "author": {
+    "name": "ai-agents-srp-hub"
+  },
+  "repository": "https://github.com/ai-agents-srp-hub/codex-skill-custom",
+  "license": "Apache-2.0",
+  "skills": "./.agents/skills/",
+  "interface": {
+    "displayName": "Codex Custom Skill & Rule Pack",
+    "category": "Development",
+    "logo": "./assets/logo.svg"
+  }
+}
